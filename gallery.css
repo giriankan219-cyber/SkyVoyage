@@ -1,0 +1,379 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 15px;
+}
+.nav{
+    text-decoration: none;
+    color:  white;
+    position: relative;
+    top: 5px;
+    cursor: pointer;
+    padding: 10px 0px 10px 0px;
+}
+body{
+   background-color: antiquewhite;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 60px;
+    
+}
+.white{
+    color: white;
+     font-weight: bold;
+    font-size: 20px;
+}
+.blue{
+    color: rgb(75, 12, 235);
+    font-weight: bold;
+    font-size: 20px;
+}
+.trip{
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    height: 30px;
+    border-radius: 15px;
+    width: 100px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    text-decoration: none;
+}
+#about_us,#destination,#services,#packages,#gallery,#contact,#home{
+    width: 75px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 13px;
+    transition: all 0.3s ease-in-out;
+}
+#destination:hover,#services:hover,#packages:hover,#about_us:hover,#contact:hover,#home:hover{
+
+    background-color: rgb(52, 235, 216);
+}
+#gallery{
+    background-color: rgb(52, 235, 216);
+    border-radius: 15px;
+    text-align: center;
+    
+}
+.trip:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+
+}
+.gallery{
+    text-align: center;
+    font-weight: bold;
+    color: blue;
+    font-size: 30px;
+}
+.photo{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+.photos{
+    object-fit: cover;
+    height: 250px;
+    width: 100%;
+    border-radius: 10px;
+    transition: all 0.5s ease-in-out;
+    box-shadow: 0 0 4px black;
+}
+.photos:hover{
+    transform: translateY(-7px) scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+
+}
+.discover{
+    background-image: url("amsterdam-canals.jpeg");
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    height: 700px;
+    margin-top: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    color: white;
+}
+.footer{
+    width: 100%;
+    background: #001d46;
+    color: white;
+    padding: 18px 4% 10px;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+.foot{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding-bottom: 15px;
+}
+
+.footer-logo .sky{
+    font-size: 21px;
+    color: white;
+    margin-bottom: -5px;
+}
+
+.blue3{
+    color: #16baff;
+}
+
+.travel{
+    font-size: 9px;
+    color: #b9d9ff;
+}
+
+.footer-logo p{
+    font-size: 11px;
+    margin-top: 17px;
+    color: #d6e8ff;
+}
+
+.footer-links,
+.footer-services,
+.footer-social{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-links h4,
+.footer-services h4,
+.footer-social h4{
+    font-size: 12px;
+    margin-bottom: 3px;
+    color: white;
+}
+
+.footer-links a,
+.footer-services a{
+    text-decoration: none;
+    color: #d6e8ff;
+    font-size: 10px;
+}
+
+.footer-links a:hover,
+.footer-services a:hover{
+    color: #16baff;
+}
+
+.social-icons{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.social-icons a{
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    color: #16baff;
+    transform: translateY(-3px);
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    color: #d6e8ff;}
+
+@media (max-width: 1024px){
+
+    .photo{
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .photos{
+        height: 220px;
+    }
+
+    .discover{
+        height: 600px;
+        font-size: 32px;
+        background-position: center;
+        background-size: cover;
+    }
+}
+
+@media (max-width: 768px){
+
+    header{
+        height: auto;
+        min-height: 60px;
+        padding: 10px 0;
+    }
+
+    .navbar{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 15px;
+        top: 0;
+        padding: 5px 10px;
+    }
+
+    .nav{
+        top: 0;
+        padding: 8px 5px;
+    }
+
+    .white,.blue{
+        font-size: 17px;
+    }
+
+    .trip{
+        width: 90px;
+        font-size: 13px;
+    }
+
+    .gallery{
+        font-size: 26px;
+    }
+
+    .photo{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .photos{
+        height: 200px;
+    }
+
+    .discover{
+        height: 500px;
+        font-size: 28px;
+        text-align: center;
+        padding: 0 10px;
+        box-sizing: border-box;
+        background-position: center;
+    }
+
+    .footer{
+        padding: 18px 3% 10px;
+    }
+
+    .foot{
+        gap: 12px;
+    }
+
+    .footer-bottom{
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px){
+
+    .navbar{
+        gap: 5px 8px;
+    }
+
+    .nav{
+        font-size: 12px;
+    }
+
+    #about_us,#destination,#services,#packages,#gallery,#contact,#home{
+        width: 65px;
+        font-size: 11px;
+    }
+
+    .white,.blue{
+        font-size: 15px;
+    }
+
+    .trip{
+        width: 80px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    .gallery{
+        font-size: 23px;
+    }
+
+    .photo{
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 0 12px;
+    }
+
+    .photos{
+        height: 230px;
+    }
+
+    .discover{
+        height: 400px;
+        font-size: 22px;
+        padding: 0 12px;
+    }
+
+    .footer{
+        padding: 18px 4% 10px;
+    }
+
+    .foot{
+        grid-template-columns: 1.4fr 1fr 1fr 1fr;
+        gap: 8px;
+    }
+
+    .footer-logo .sky{
+        font-size: 18px;
+    }
+
+    .travel{
+        font-size: 8px;
+    }
+
+    .footer-logo p{
+        font-size: 9px;
+    }
+
+    .footer-links h4,
+    .footer-services h4,
+    .footer-social h4{
+        font-size: 10px;
+    }
+
+    .footer-links a,
+    .footer-services a{
+        font-size: 9px;
+    }
+
+    .social-icons{
+        gap: 7px;
+    }
+
+    .social-icons a{
+        font-size: 13px;
+    }
+
+    .footer-bottom{
+        font-size: 8px;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}

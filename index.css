@@ -1,0 +1,193 @@
+body{
+    margin: 0;
+    background: #f0f4ff;
+    font-family: 'Segoe UI', sans-serif;
+    position: relative;
+    background-image: url("ballons.jpeg");
+    background-size: cover;
+}
+.page{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.welcome{
+    text-align: center;
+    margin-bottom: 10px;
+}
+.welcome h1{
+    margin: 0;
+    color: #1a237e;
+}
+.welcome p{
+    color: #666;
+    margin-top: 5px;
+}
+.registration{
+    background: white;
+    padding: 25px 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    width: 340px;
+    text-align: center;
+}
+.registration label{
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+.ph_number, .mail, .password, .otp-type{
+    width: 100%;
+    padding: 11px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+.ph_number:focus, .mail:focus, .password:focus, .otp-type:focus{
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+.otp-send{
+    background: #eef2ff;
+    color: #4f46e5;
+    border: 1px solid #4f46e5;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.otp-check{
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 11px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.account, .policy{
+    font-size: 12px;
+    color: #666;
+}
+a{
+    text-decoration: none;
+}
+.otp-send:hover{
+    background: #4f46e5;
+    color: white;
+}
+
+.otp-check:hover{
+    background: #3730a3;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.3);
+}
+.registration{
+    width: 340px;
+    max-width: 90%;
+}
+
+@media (max-width: 768px){
+
+    .page{
+        min-height: 100vh;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+    .welcome h1{
+        font-size: 28px;
+    }
+
+    .welcome p{
+        font-size: 14px;
+    }
+
+    .registration{
+        width: 380px;
+        max-width: 90%;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    body{
+        background-position: center;
+        background-attachment: scroll;
+    }
+}
+
+@media (max-width: 480px){
+
+    .page{
+        padding: 25px 12px;
+    }
+
+    .welcome{
+        margin-bottom: 15px;
+    }
+
+    .welcome h1{
+        font-size: 24px;
+    }
+
+    .welcome p{
+        font-size: 13px;
+    }
+
+    .registration{
+        width: 100%;
+        max-width: 100%;
+        padding: 22px 18px;
+        border-radius: 14px;
+    }
+
+    .registration label{
+        font-size: 13px;
+    }
+
+    .ph_number,
+    .mail,
+    .password,
+    .otp-type{
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .otp-send,
+    .otp-check{
+        padding: 11px;
+        font-size: 14px;
+    }
+
+    .account,
+    .policy{
+        font-size: 11px;
+    }
+
+    body{
+        background-position: center;
+        background-size: cover;
+    }
+}
+
+@media (max-width: 350px){
+
+    .registration{
+        padding: 18px 14px;
+    }
+
+    .welcome h1{
+        font-size: 21px;
+    }
+
+    .welcome p{
+        font-size: 12px;
+    }
+}
