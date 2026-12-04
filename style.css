@@ -1,0 +1,3592 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.hero {
+    height: 90vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.maldives .hero {
+    background-image: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.4)), url("https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=1600");
+}
+
+.thailand .hero {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url("https://images.unsplash.com/photo-1528181304800-259b08848526?w=1600");
+}
+
+.tajmahal .hero {
+    background-image: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.4)), url("https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1600");
+}
+
+.greatwall .hero {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)), url("https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=1600");
+}
+
+.mountfuji .hero {
+    background-image: linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.4)), url("https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1600");
+}
+.petronas .hero {
+    background-image:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=1600");
+}
+.marinabaysands .hero {
+    background-image:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=1600");
+}
+.halongbay .hero {
+    background-image:
+    linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.4)),
+    url("https://images.unsplash.com/photo-1528127269322-539801943592?w=1600");
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+nav h2 {
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero-content {
+    text-align: center;
+    padding-top: 170px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin: 15px;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 30px;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.maldives .explore-btn,
+.maldives .book-btn {
+    background: #1596a5;
+}
+
+.thailand .explore-btn,
+.thailand .book-btn {
+    background: #d18b37;
+}
+
+.tajmahal .explore-btn,
+.tajmahal .book-btn {
+    background: #b58b58;
+}
+
+.greatwall .explore-btn,
+.greatwall .book-btn {
+    background: #b34c36;
+}
+
+.mountfuji .explore-btn,
+.mountfuji .book-btn {
+    background: #d46b82;
+}
+
+.about {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.about h2,
+.places h2,
+.activities h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about > p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #555;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.details h3 {
+    margin-bottom: 10px;
+}
+
+.maldives .details h3 {
+    color: #1596a5;
+}
+
+.thailand .details h3 {
+    color: #d18b37;
+}
+
+.tajmahal .details h3 {
+    color: #b58b58;
+}
+
+.greatwall .details h3 {
+    color: #b34c36;
+}
+
+.mountfuji .details h3 {
+    color: #d46b82;
+}
+
+.places,
+.activities {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 18px 0 10px;
+}
+
+.card p {
+    color: #666;
+    padding: 0 15px 20px;
+    line-height: 1.5;
+}
+
+.booking {
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.maldives .booking {
+    background: #104b57;
+}
+
+.thailand .booking {
+    background: #603e26;
+}
+
+.tajmahal .booking {
+    background: #493a2e;
+}
+
+.greatwall .booking {
+    background: #4a302a;
+}
+
+.mountfuji .booking {
+    background: #49313b;
+}
+
+.booking h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.booking p {
+    margin-bottom: 30px;
+}
+
+.book-btn {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.book-btn:hover {
+    filter: brightness(.85);
+}
+
+.petronas .booking {
+    background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1600");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+}
+
+.marinabaysands .booking {
+    background:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=1600");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+}
+
+.halongbay .booking {
+    background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1528127269322-539801943592?w=1600");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+}
+
+.angkorwat .hero {
+    background-image:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1606293926075-69a00dbfde81?w=1600");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.petra .hero {
+    background-image:
+    linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1579606032821-4e6161c81bd3?w=1600");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.angkorwat .booking {
+    background:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?w=1600");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+}
+
+.petra .booking {
+    background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1600");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 100px 20px;
+}
+
+.angkorwat .explore-btn,
+.angkorwat .book-btn {
+    background: #a87535;
+}
+
+.petra .explore-btn,
+.petra .book-btn {
+    background: #b75b3b;
+}
+
+.angkorwat .details h3 {
+    color: #a87535;
+}
+
+.petra .details h3 {
+    color: #b75b3b;
+}
+
+.sigiriya .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya_Sri_Lanka.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sigiriya .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya%2C_Sri_Lanka.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.faisalmosque .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Faisal_Mosque%2CIslamabad.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.faisalmosque .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Islamabad_-_Faisal_Mosque.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.gallery {
+    text-align: center;
+}
+
+.gallery h2 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.gallery-container .card {
+    width: 30%;
+}
+
+.banaue .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Banaue_Rice_Terraces_of_the_Philippines.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.banaue .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Rice_Terraces_near_Banaue.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.registan .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Registan_square_Samarkand.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.registan .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Registan_square_%28Samarkand%29.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.islamicmuseum .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Museum_of_Islamic_Art%2C_Doha_%2854704206856%29.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.islamicmuseum .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Museum_of_Islamic_Art_in_Doha_%283820043632%29.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.gyeongbokgung .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Palace.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.gyeongbokgung .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Gyeongbokgung_Mar_2025_26.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.gardensbythebay .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.gardensbythebay .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Singapore_Flower-Dome-and-Cloud-Forest-in-The-Gardens-01.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.goa .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Goa_Fort_View.jpg");
+    background-position: center;
+}
+
+.goa .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Calangute_beach_Goa.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.statueofliberty .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Statue_Of_Liberty.jpg");
+    background-position: center;
+}
+
+.statueofliberty .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty-New_York_City.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.grandcanyon .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Grand_Canyon,_Arizona.jpg");
+    background-position: center;
+}
+
+.grandcanyon .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_Grand_Canyon.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.timessquare .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Time_Square-New_York_City.jpg");
+    background-position: center;
+}
+
+.timessquare .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/NY_Times_Square.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.golden-gate-bridge {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.golden-gate-bridge .hero {
+    min-height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Gate%20Bridge.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.golden-gate-bridge .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.golden-gate-bridge .hero-content h1 {
+    font-size: 65px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.golden-gate-bridge .hero-content p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+    color: #f1f1f1;
+}
+
+.golden-gate-bridge .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.golden-gate-bridge .gallery h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 45px;
+}
+
+.golden-gate-bridge .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.golden-gate-bridge .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.golden-gate-bridge .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.golden-gate-bridge .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.golden-gate-bridge .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.golden-gate-bridge .booking {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Gate%20Bridge%20at%20sunset.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.golden-gate-bridge .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.golden-gate-bridge .booking-title {
+    color: white;
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.golden-gate-bridge .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.golden-gate-bridge .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.golden-gate-bridge .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .golden-gate-bridge .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .golden-gate-bridge .hero-content p {
+        font-size: 16px;
+    }
+
+    .golden-gate-bridge .gallery {
+        padding: 55px 6%;
+    }
+
+    .golden-gate-bridge .gallery h2 {
+        font-size: 30px;
+    }
+
+    .golden-gate-bridge .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .golden-gate-bridge .gallery-card img {
+        height: 240px;
+    }
+
+    .golden-gate-bridge .booking-title {
+        font-size: 34px;
+    }
+
+    .golden-gate-bridge .booking-description {
+        font-size: 16px;
+    }
+}
+.golden-gate-bridge .booking {
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Sunset%20at%20the%20Golden%20Gate%20Bridge.jpg") center/cover no-repeat;
+}
+
+.niagara-falls {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.niagara-falls .hero {
+    min-height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Niagara%20Falls%2A.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.niagara-falls .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.niagara-falls .hero-content h1 {
+    font-size: 65px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.niagara-falls .hero-content p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+    color: #f1f1f1;
+}
+
+.niagara-falls .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.niagara-falls .gallery h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 45px;
+}
+
+.niagara-falls .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.niagara-falls .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.niagara-falls .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.niagara-falls .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.niagara-falls .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.niagara-falls .booking {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Niagara%20Falls.JPG") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.niagara-falls .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.niagara-falls .booking-title {
+    color: white;
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.niagara-falls .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.niagara-falls .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.niagara-falls .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .niagara-falls .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .niagara-falls .hero-content p {
+        font-size: 16px;
+    }
+
+    .niagara-falls .gallery {
+        padding: 55px 6%;
+    }
+
+    .niagara-falls .gallery h2 {
+        font-size: 30px;
+    }
+
+    .niagara-falls .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .niagara-falls .gallery-card img {
+        height: 240px;
+    }
+
+    .niagara-falls .booking-title {
+        font-size: 34px;
+    }
+
+    .niagara-falls .booking-description {
+        font-size: 16px;
+    }
+}
+
+.lake-louise {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.lake-louise .hero {
+    min-height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Louise%20landscape%20%28Unsplash%29.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.lake-louise .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.lake-louise .hero-content h1 {
+    font-size: 65px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.lake-louise .hero-content p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+    color: #f1f1f1;
+}
+
+.lake-louise .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.lake-louise .gallery h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 45px;
+}
+
+.lake-louise .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.lake-louise .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.lake-louise .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.lake-louise .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.lake-louise .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.lake-louise .booking {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Beautiful%20Landscape%20At%20Lake%20Louise.webp") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.lake-louise .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.lake-louise .booking-title {
+    color: white;
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.lake-louise .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.lake-louise .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.lake-louise .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .lake-louise .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .lake-louise .hero-content p {
+        font-size: 16px;
+    }
+
+    .lake-louise .gallery {
+        padding: 55px 6%;
+    }
+
+    .lake-louise .gallery h2 {
+        font-size: 30px;
+    }
+
+    .lake-louise .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .lake-louise .gallery-card img {
+        height: 240px;
+    }
+
+    .lake-louise .booking-title {
+        font-size: 34px;
+    }
+
+    .lake-louise .booking-description {
+        font-size: 16px;
+    }
+}
+
+.chichen-itza {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.chichen-itza .hero {
+    min-height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Chichen%20Itza-El%20Castillo.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.chichen-itza .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.chichen-itza .hero-content h1 {
+    font-size: 65px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.chichen-itza .hero-content p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+    color: #f1f1f1;
+}
+
+.chichen-itza .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.chichen-itza .gallery h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 45px;
+}
+
+.chichen-itza .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.chichen-itza .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.chichen-itza .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.chichen-itza .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.chichen-itza .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.chichen-itza .booking {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Panorama%20of%20El%20Castillo%20%28The%20Castle%29%20-%20Chichen%20Itza%20Archaeological%20Site%20-%20Yucatan%20-%20Mexico%20-%2002.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.chichen-itza .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.chichen-itza .booking-title {
+    color: white;
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.chichen-itza .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.chichen-itza .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.chichen-itza .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .chichen-itza .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .chichen-itza .hero-content p {
+        font-size: 16px;
+    }
+
+    .chichen-itza .gallery {
+        padding: 55px 6%;
+    }
+
+    .chichen-itza .gallery h2 {
+        font-size: 30px;
+    }
+
+    .chichen-itza .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .chichen-itza .gallery-card img {
+        height: 240px;
+    }
+
+    .chichen-itza .booking-title {
+        font-size: 34px;
+    }
+
+    .chichen-itza .booking-description {
+        font-size: 16px;
+    }
+}
+
+.cancun {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.cancun .hero {
+    min-height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Cancun%20beach.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.cancun .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.cancun .hero-content h1 {
+    font-size: 65px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cancun .hero-content p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+    color: #f1f1f1;
+}
+
+.cancun .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.cancun .gallery h2 {
+    font-size: 38px;
+    color: #222;
+    margin-bottom: 45px;
+}
+
+.cancun .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cancun .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.cancun .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.cancun .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.cancun .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.cancun .booking {
+    min-height: 500px;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Atardecer%20en%20Cancun.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cancun .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.cancun .booking-title {
+    color: white;
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.cancun .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.cancun .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.cancun .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .cancun .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .cancun .hero-content p {
+        font-size: 16px;
+    }
+
+    .cancun .gallery {
+        padding: 55px 6%;
+    }
+
+    .cancun .gallery h2 {
+        font-size: 30px;
+    }
+
+    .cancun .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cancun .gallery-card img {
+        height: 240px;
+    }
+
+    .cancun .booking-title {
+        font-size: 34px;
+    }
+
+    .cancun .booking-description {
+        font-size: 16px;
+    }
+}
+.havana-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.havana-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/El%20Capitolio%20Havana%20Cuba.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.havana-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.havana-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.havana-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.havana-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.havana-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.havana-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.havana-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.havana-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.havana-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.havana-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.havana-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Cuba%20-%20Atardecer%20en%20La%20Habana%20desde%20la%20terraza%20del%20Hotel%20Deauville%20-%20panoramio.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.havana-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.havana-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.havana-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.havana-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.havana-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .havana-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .havana-page .hero p {
+        font-size: 16px;
+    }
+
+    .havana-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .havana-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .havana-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .havana-page .gallery-card img {
+        height: 240px;
+    }
+
+    .havana-page .booking-title {
+        font-size: 34px;
+    }
+
+    .havana-page .booking-description {
+        font-size: 16px;
+    }
+}
+.christ-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.christ-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Christ-Redeemer-Rio-de-Janeiro.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.christ-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.christ-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.christ-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.christ-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.christ-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.christ-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.christ-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.christ-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.christ-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.christ-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.christ-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Copacabana%20beach%20rio.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.christ-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.christ-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.christ-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.christ-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.christ-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .christ-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .christ-page .hero p {
+        font-size: 16px;
+    }
+
+    .christ-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .christ-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .christ-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .christ-page .gallery-card img {
+        height: 240px;
+    }
+
+    .christ-page .booking-title {
+        font-size: 34px;
+    }
+
+    .christ-page .booking-description {
+        font-size: 16px;
+    }
+}
+.iguazu-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.iguazu-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/00%201838%20Iguazu%20Falls%20from%20the%20Brazilian%20side.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.iguazu-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.iguazu-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.iguazu-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.iguazu-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.iguazu-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.iguazu-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.iguazu-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.iguazu-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.iguazu-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.iguazu-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.iguazu-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/IguazuGargantaDelDiablo.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.iguazu-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.iguazu-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.iguazu-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.iguazu-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.iguazu-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .iguazu-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .iguazu-page .hero p {
+        font-size: 16px;
+    }
+
+    .iguazu-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .iguazu-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .iguazu-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .iguazu-page .gallery-card img {
+        height: 240px;
+    }
+
+    .iguazu-page .booking-title {
+        font-size: 34px;
+    }
+
+    .iguazu-page .booking-description {
+        font-size: 16px;
+    }
+}
+.machu-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.machu-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Peru%20Machu%20Picchu.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.machu-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.machu-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.machu-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.machu-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.machu-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.machu-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.machu-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.machu-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.machu-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.machu-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.machu-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Machu%20Picchu%2C%20Per%C3%BA.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.machu-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.machu-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.machu-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.machu-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.machu-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .machu-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .machu-page .hero p {
+        font-size: 16px;
+    }
+
+    .machu-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .machu-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .machu-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .machu-page .gallery-card img {
+        height: 240px;
+    }
+
+    .machu-page .booking-title {
+        font-size: 34px;
+    }
+
+    .machu-page .booking-description {
+        font-size: 16px;
+    }
+}
+.uyuni-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.uyuni-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Salt%20Flat%20Uyuni.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.uyuni-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.uyuni-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.uyuni-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.uyuni-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.uyuni-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.uyuni-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.uyuni-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.uyuni-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.uyuni-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.uyuni-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.uyuni-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/The%20Salar%20de%20Uyuni%20in%20Bolivia%20is%20the%20world%27s%20largest%20salt%20flat%20%28iss074e0319935%29.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.uyuni-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.uyuni-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.uyuni-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.uyuni-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.uyuni-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .uyuni-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .uyuni-page .hero p {
+        font-size: 16px;
+    }
+
+    .uyuni-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .uyuni-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .uyuni-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .uyuni-page .gallery-card img {
+        height: 240px;
+    }
+
+    .uyuni-page .booking-title {
+        font-size: 34px;
+    }
+
+    .uyuni-page .booking-description {
+        font-size: 16px;
+    }
+}
+.cartagena-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.cartagena-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Streetsofcartagena.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.cartagena-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.cartagena-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.cartagena-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.cartagena-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.cartagena-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.cartagena-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cartagena-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.cartagena-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cartagena-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.cartagena-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.cartagena-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Cartagena%27s%20streets.JPG");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cartagena-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.cartagena-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.cartagena-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.cartagena-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.cartagena-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .cartagena-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .cartagena-page .hero p {
+        font-size: 16px;
+    }
+
+    .cartagena-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .cartagena-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .cartagena-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cartagena-page .gallery-card img {
+        height: 240px;
+    }
+
+    .cartagena-page .booking-title {
+        font-size: 34px;
+    }
+
+    .cartagena-page .booking-description {
+        font-size: 16px;
+    }
+}
+.torres-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.torres-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Torres%20Del%20Paine%20National%20Park.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.torres-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.torres-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.torres-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.torres-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.torres-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.torres-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.torres-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.torres-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.torres-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.torres-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.torres-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Torres%20del%20Paine%20-%20Flickr%20-%20Doug%20Scortegagna.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.torres-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.torres-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.torres-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.torres-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.torres-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .torres-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .torres-page .hero p {
+        font-size: 16px;
+    }
+
+    .torres-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .torres-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .torres-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .torres-page .gallery-card img {
+        height: 240px;
+    }
+
+    .torres-page .booking-title {
+        font-size: 34px;
+    }
+
+    .torres-page .booking-description {
+        font-size: 16px;
+    }
+}
+.eiffel-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.eiffel-page .hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20Eiffel%20Tower%20from%20Trocad%C3%A9ro.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.eiffel-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.eiffel-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.eiffel-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.eiffel-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.eiffel-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.eiffel-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.eiffel-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.eiffel-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.eiffel-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.eiffel-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.eiffel-page .booking {
+    min-height: 500px;
+    background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20Eiffel%20vista%20de%20noche.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.eiffel-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.eiffel-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.eiffel-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.eiffel-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.eiffel-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .eiffel-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .eiffel-page .hero p {
+        font-size: 16px;
+    }
+
+    .eiffel-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .eiffel-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .eiffel-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .eiffel-page .gallery-card img {
+        height: 240px;
+    }
+
+    .eiffel-page .booking-title {
+        font-size: 34px;
+    }
+
+    .eiffel-page .booking-description {
+        font-size: 16px;
+    }
+}
+.colosseum-page,
+.bigben-page,
+.santorini-page,
+.swiss-page,
+.sagrada-page,
+.amsterdam-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.colosseum-page .hero,
+.bigben-page .hero,
+.santorini-page .hero,
+.swiss-page .hero,
+.sagrada-page .hero,
+.amsterdam-page .hero {
+    min-height: 90vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.colosseum-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum%20exterior.jpg");
+}
+
+.bigben-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth%20Tower%20and%20the%20north%20front%20of%20the%20Palace%20of%20Westminster%2C%20London.jpg");
+}
+
+.santorini-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Oia%20Santorini%20Blue%20Domes.jpg");
+}
+
+.swiss-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Matterhorn%20Suisse.jpg");
+}
+
+.sagrada-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada%20Familia%20Barcelona%201.jpg");
+}
+
+.amsterdam-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20Canals.jpg");
+}
+
+.colosseum-page .hero-content,
+.bigben-page .hero-content,
+.santorini-page .hero-content,
+.swiss-page .hero-content,
+.sagrada-page .hero-content,
+.amsterdam-page .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+.colosseum-page .hero h1,
+.bigben-page .hero h1,
+.santorini-page .hero h1,
+.swiss-page .hero h1,
+.sagrada-page .hero h1,
+.amsterdam-page .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.colosseum-page .hero p,
+.bigben-page .hero p,
+.santorini-page .hero p,
+.swiss-page .hero p,
+.sagrada-page .hero p,
+.amsterdam-page .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.colosseum-page .gallery,
+.bigben-page .gallery,
+.santorini-page .gallery,
+.swiss-page .gallery,
+.sagrada-page .gallery,
+.amsterdam-page .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.colosseum-page .gallery h2,
+.bigben-page .gallery h2,
+.santorini-page .gallery h2,
+.swiss-page .gallery h2,
+.sagrada-page .gallery h2,
+.amsterdam-page .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+.colosseum-page .gallery-container,
+.bigben-page .gallery-container,
+.santorini-page .gallery-container,
+.swiss-page .gallery-container,
+.sagrada-page .gallery-container,
+.amsterdam-page .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.colosseum-page .gallery-card,
+.bigben-page .gallery-card,
+.santorini-page .gallery-card,
+.swiss-page .gallery-card,
+.sagrada-page .gallery-card,
+.amsterdam-page .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    transition: 0.4s;
+}
+
+.colosseum-page .gallery-card:hover,
+.bigben-page .gallery-card:hover,
+.santorini-page .gallery-card:hover,
+.swiss-page .gallery-card:hover,
+.sagrada-page .gallery-card:hover,
+.amsterdam-page .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.colosseum-page .gallery-card img,
+.bigben-page .gallery-card img,
+.santorini-page .gallery-card img,
+.swiss-page .gallery-card img,
+.sagrada-page .gallery-card img,
+.amsterdam-page .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.colosseum-page .gallery-card h3,
+.bigben-page .gallery-card h3,
+.santorini-page .gallery-card h3,
+.swiss-page .gallery-card h3,
+.sagrada-page .gallery-card h3,
+.amsterdam-page .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+.colosseum-page .booking,
+.bigben-page .booking,
+.santorini-page .booking,
+.swiss-page .booking,
+.sagrada-page .booking,
+.amsterdam-page .booking {
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.colosseum-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.58), rgba(0,0,0,0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/01%20Colosseum%20Exterior.jpg");
+}
+
+.bigben-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.58), rgba(0,0,0,0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Big%20Ben%20London%2C%20Night%20Time.jpg");
+}
+
+.santorini-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Blue%20Dome%20%40%20Santorini%20Oia.jpg");
+}
+
+.swiss-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Swiss%20Alps.jpg");
+}
+
+.sagrada-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.58), rgba(0,0,0,0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada%20Familia%20in%20Barcelona.jpg");
+}
+
+.amsterdam-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.58), rgba(0,0,0,0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20Holland%2CCanals.jpg");
+}
+
+.colosseum-page .booking-content,
+.bigben-page .booking-content,
+.santorini-page .booking-content,
+.swiss-page .booking-content,
+.sagrada-page .booking-content,
+.amsterdam-page .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.colosseum-page .booking-title,
+.bigben-page .booking-title,
+.santorini-page .booking-title,
+.swiss-page .booking-title,
+.sagrada-page .booking-title,
+.amsterdam-page .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.colosseum-page .booking-description,
+.bigben-page .booking-description,
+.santorini-page .booking-description,
+.swiss-page .booking-description,
+.sagrada-page .booking-description,
+.amsterdam-page .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.colosseum-page .booking-btn,
+.bigben-page .booking-btn,
+.santorini-page .booking-btn,
+.swiss-page .booking-btn,
+.sagrada-page .booking-btn,
+.amsterdam-page .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+.colosseum-page .booking-btn:hover,
+.bigben-page .booking-btn:hover,
+.santorini-page .booking-btn:hover,
+.swiss-page .booking-btn:hover,
+.sagrada-page .booking-btn:hover,
+.amsterdam-page .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .colosseum-page .hero h1,
+    .bigben-page .hero h1,
+    .santorini-page .hero h1,
+    .swiss-page .hero h1,
+    .sagrada-page .hero h1,
+    .amsterdam-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .colosseum-page .hero p,
+    .bigben-page .hero p,
+    .santorini-page .hero p,
+    .swiss-page .hero p,
+    .sagrada-page .hero p,
+    .amsterdam-page .hero p {
+        font-size: 16px;
+    }
+
+    .colosseum-page .gallery,
+    .bigben-page .gallery,
+    .santorini-page .gallery,
+    .swiss-page .gallery,
+    .sagrada-page .gallery,
+    .amsterdam-page .gallery {
+        padding: 55px 6%;
+    }
+
+    .colosseum-page .gallery h2,
+    .bigben-page .gallery h2,
+    .santorini-page .gallery h2,
+    .swiss-page .gallery h2,
+    .sagrada-page .gallery h2,
+    .amsterdam-page .gallery h2 {
+        font-size: 30px;
+    }
+
+    .colosseum-page .gallery-container,
+    .bigben-page .gallery-container,
+    .santorini-page .gallery-container,
+    .swiss-page .gallery-container,
+    .sagrada-page .gallery-container,
+    .amsterdam-page .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .colosseum-page .gallery-card img,
+    .bigben-page .gallery-card img,
+    .santorini-page .gallery-card img,
+    .swiss-page .gallery-card img,
+    .sagrada-page .gallery-card img,
+    .amsterdam-page .gallery-card img {
+        height: 240px;
+    }
+
+    .colosseum-page .booking-title,
+    .bigben-page .booking-title,
+    .santorini-page .booking-title,
+    .swiss-page .booking-title,
+    .sagrada-page .booking-title,
+    .amsterdam-page .booking-title {
+        font-size: 34px;
+    }
+
+    .colosseum-page .booking-description,
+    .bigben-page .booking-description,
+    .santorini-page .booking-description,
+    .swiss-page .booking-description,
+    .sagrada-page .booking-description,
+    .amsterdam-page .booking-description {
+        font-size: 16px;
+    }
+}
+.brandenburg-page,
+.charles-page,
+.parliament-page,
+.venice-page,
+.northern-page,
+.dubrovnik-page,
+.neuschwanstein-page,
+.basil-page,
+.norway-page,
+.bruges-page {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .hero {
+    min-height: 90vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.brandenburg-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Brandenburg%20Gate%2C%20Berlin%20Germany.jpg");
+}
+
+.charles-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Bridge.jpg");
+}
+
+.parliament-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Hungarian%20Parliament%20Building%2C%20Budapest.jpg");
+}
+
+.venice-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/The%20Grand%20Canal.%20Venice%2C%20Italy.jpg");
+}
+
+.northern-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Aurora%20Borealis-Northern%20Lights%20Iceland.jpg");
+}
+
+.dubrovnik-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik%20Old%20City.jpg");
+}
+
+.neuschwanstein-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Neuschwanstein%20Castle.jpg");
+}
+
+.basil-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/St.%20Basil%27s%20Cathedral%2C%20Moscow%2C%20Russia.jpg");
+}
+
+.norway-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Norwegian%20Fjord.jpg");
+}
+
+.bruges-page .hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Bruges%20canal.jpg");
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .hero-content {
+    max-width: 850px;
+    color: white;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .hero p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+    color: #222;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    transition: 0.4s;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery-card h3 {
+    padding: 22px 12px;
+    font-size: 21px;
+    color: #333;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking {
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.brandenburg-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.58), rgba(0,0,0,0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/The%20Brandenburg%20Gate.jpg");
+}
+
+.charles-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.58), rgba(0,0,0,0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Bridge-Prague.jpg");
+}
+
+.parliament-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.58), rgba(0,0,0,0.58)), url("https://commons.wikimedia.org/wiki/Special:FilePath/HungarianParliamentBuilding.jpg");
+}
+
+.venice-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Grand%20Canal%2C%20Venice%2C%20Italy.jpg");
+}
+
+.northern-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Aurora%20Borealis%20from%20the%20rooftop%20in%20Iceland.jpg");
+}
+
+.dubrovnik-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Old%20Town%20of%20Dubrovnik.jpg");
+}
+
+.neuschwanstein-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.48), rgba(0,0,0,0.48)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Neuschwanstein%20Castle%2C%20Germany.jpg");
+}
+
+.basil-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Basil%27s%20Cathedral%2C%20Moscow.jpg");
+}
+
+.norway-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Geirangerfjord%2C%20Norway.jpg");
+}
+
+.bruges-page .booking {
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("https://commons.wikimedia.org/wiki/Special:FilePath/Belgium-bruges-canal.jpg");
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking-title {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking-description {
+    color: #f1f1f1;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
+}
+
+:is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking-btn:hover {
+    background: white;
+    color: #ff6b35;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .hero h1 {
+        font-size: 42px;
+    }
+
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .hero p {
+        font-size: 16px;
+    }
+
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery {
+        padding: 55px 6%;
+    }
+
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery h2 {
+        font-size: 30px;
+    }
+
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .gallery-card img {
+        height: 240px;
+    }
+
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking-title {
+        font-size: 34px;
+    }
+
+    :is(.brandenburg-page, .charles-page, .parliament-page, .venice-page, .northern-page, .dubrovnik-page, .neuschwanstein-page, .basil-page, .norway-page, .bruges-page) .booking-description {
+        font-size: 16px;
+    }
+}
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.48);
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .hero h1,
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .hero p {
+    position: relative;
+    z-index: 1;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .hero p {
+    max-width: 750px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery h2 {
+    font-size: 36px;
+    margin-bottom: 35px;
+    color: #222;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-card:hover img {
+    transform: scale(1.05);
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-card h3 {
+    padding: 18px;
+    margin: 0;
+    font-size: 20px;
+    color: #222;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking {
+    min-height: 350px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking h2,
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking p,
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking a {
+    position: relative;
+    z-index: 1;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking p {
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking a {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 14px 30px;
+    background: #ff8c42;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+:is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .booking a:hover {
+    background: #e66b20;
+    transform: translateY(-3px);
+}
+
+.lisbon-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Lisbon%20-%20Torre%20de%20Belem.jpg");
+}
+
+.lisbon-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Lisbon%20Portugal.jpg");
+}
+
+.bled-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Bled%20Slovenia.jpg");
+}
+
+.bled-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Bled%20panorama%20with%20island%20church%20Slovenia%202025.jpg");
+}
+
+.edinburgh-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh%20Castle.jpg");
+}
+
+.edinburgh-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh%20Old%20Town.jpg");
+}
+
+.giza-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The%20pyramids%20of%20Giza.jpg");
+}
+
+.giza-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Sphinx%20of%20Giza.jpg");
+}
+
+.tablemountain-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Table%20Mountain.jpg");
+}
+
+.tablemountain-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Table%20mountain%20in%20Cape%20Town.jpg");
+}
+
+.victoria-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20Falls.jpg");
+}
+
+.victoria-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20Falls%20Zimbabwe.jpg");
+}
+
+.serengeti-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Serengeti%20National%20Park%20in%20Tanzania.jpg");
+}
+
+.serengeti-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Serengeti%20landscape.jpg");
+}
+
+.kilimanjaro-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Kilimanjaro%20Tanzania.jpg");
+}
+
+.kilimanjaro-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Kilimanjaro.jpg");
+}
+
+.marrakech-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech%20djemaa.jpg");
+}
+
+.marrakech-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Bahia%20Palace%20Marrakech.jpg");
+}
+
+.anse-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Anse%20Source%20d%27Argent%2C%20La%20Digue%2C%20Seychelles.jpg");
+}
+
+.anse-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Anse%20Source%20d%27Argent%20-%20La%20Digue%20-%20Seychelles%20-%2001.jpg");
+}
+
+.maasai-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Maasai%20Mara%2C%20Kenya.jpg");
+}
+
+.maasai-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Serengeti%20National%20Park%20in%20Tanzania.jpg");
+}
+
+.sydney-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sydney%20Opera%20House.%20Australia.jpg");
+}
+
+.sydney-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Sydney%20Opera%20House%20Australia.jpg");
+}
+
+.reef-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Barrier%20Reef%2C%20Australia.jpg");
+}
+
+.reef-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Barrier%20Reef%20Australia.jpg");
+}
+
+.milford-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Milford%20Sound%20NZ.jpg");
+}
+
+.milford-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Milford%20Sound.jpg");
+}
+
+.hobbiton-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Hobbiton%2C%20New%20Zealand.jpg");
+}
+
+.hobbiton-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Hobbiton.jpg");
+}
+
+.bora-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Bora%20Bora%2C%20French%20Polynesia.jpg");
+}
+
+.bora-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Bora%20Bora%20lagoon.jpg");
+}
+
+.easter-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Easter%20Island%20Moai.jpg");
+}
+
+.easter-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Mo%C3%A1is.jpg");
+}
+
+.fiji-page .hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Fiji%20Public%20Beach.jpg");
+}
+
+.fiji-page .booking {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Fiji%20islands.jpg");
+}
+
+@media (max-width: 768px) {
+    :is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .hero h1 {
+        font-size: 38px;
+    }
+
+    :is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    :is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery-card img {
+        height: 230px;
+    }
+
+    :is(.lisbon-page, .bled-page, .edinburgh-page, .giza-page, .tablemountain-page, .victoria-page, .serengeti-page, .kilimanjaro-page, .marrakech-page, .anse-page, .maasai-page, .sydney-page, .reef-page, .milford-page, .hobbiton-page, .bora-page, .easter-page, .fiji-page) .gallery h2 {
+        font-size: 29px;
+    }
+}
+.booking .button.book-button.btn {
+    display: inline-block;
+    padding: 15px 38px;
+    margin-top: 25px;
+    background: #ff8c42;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #ff8c42;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.booking .button.book-button.btn:hover {
+    background: transparent;
+    color: #ffffff;
+    border-color: #ffffff;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.booking .button.book-button.btn:active {
+    transform: scale(0.96);
+}
+
+
+footer {
+    background: #202020;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 768px) {
+    .hero {
+        height: 75vh;
+    }
+
+    .hero-content {
+        padding: 150px 15px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .details {
+        gap: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .about h2,
+    .places h2,
+    .activities h2,
+    .booking h2 {
+        font-size: 28px;
+    }
+}

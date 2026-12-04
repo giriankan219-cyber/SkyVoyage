@@ -1,0 +1,543 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 15px;
+}
+.nav{
+    text-decoration: none;
+    color:  white;
+    position: relative;
+    top: 5px;
+    cursor: pointer;
+    padding: 10px 0px 10px 0px;
+}
+body{
+   background-color: antiquewhite;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 60px;
+    
+}
+.white{
+    color: white;
+     font-weight: bold;
+    font-size: 20px;
+}
+.blue{
+    color: rgb(75, 12, 235);
+    font-weight: bold;
+    font-size: 20px;
+}
+.trip{
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    height: 30px;
+    border-radius: 15px;
+    width: 100px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    text-decoration: none;
+}
+#about_us,#destination,#services,#packages,#gallery,#contact,#home{
+    width: 75px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 13px;
+    transition: all 0.3s ease-in-out;
+}
+#destination:hover,#services:hover,#about_us:hover,#gallery:hover,#contact:hover,#home:hover{
+
+    background-color: rgb(52, 235, 216);
+}
+#packages{
+    background-color: rgb(52, 235, 216);
+    border-radius: 15px;
+    text-align: center;
+    
+}
+.trip:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+
+}
+.package{
+    width: 100%;
+    background-image: url("couple-1.jpeg");
+    background-size: cover;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size:40px ;
+    font-weight: bold;
+}
+.all_destinations{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    top: 15px;
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 60px;
+    margin-top: 3px;
+    border-radius: 20px;
+    
+    
+
+}
+.all_destinations a{
+    color: aliceblue;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+     width: 100px;
+      height: 30px;
+      transition: all 0.3s ease-in-out;
+       border-radius: 20px;
+}
+.europe2:hover,.america2:hover,.others:hover{
+
+      background-color: rgb(52, 235, 216);
+   
+}
+.asia1{
+     background-color: rgb(52, 235, 216);
+}
+.asia{
+    background-color: rgb(52, 235, 216);
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    margin-top:20px ;
+   
+    
+
+}
+.place:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 10px black;
+}
+.place{
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    transition: all 0.3s ease-in-out;
+    color:  black;;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 5px black;
+
+}
+.image{
+    object-fit: cover;
+    height: 300px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-position: center;
+}
+.book_btn{
+    width: 90px;
+    height: 40px;
+    margin-bottom: 5px;
+    margin-left: 290px;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.5s ease-in-out;
+    text-decoration: none;
+
+}
+.book_btn a{
+    color: white;
+    text-decoration: none;
+}
+.book_btn:hover{
+    transform: scale(1.09);
+}
+.offer{
+    width: 100%;
+    height: 700px;
+    background-image: url("couple-4.jpeg");
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.book_now{
+    color: white;
+    text-decoration: none;
+}
+.offer h3{
+    color: black;
+}
+.offer button{
+     width: 90px;
+    height: 35px;
+    background-color: orchid;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.5s ease-in-out;
+
+}
+.offer button:hover{
+     transform: scale(1.09);
+}
+.footer{
+    width: 100%;
+    background: #001d46;
+    color: white;
+    padding: 18px 4% 10px;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+.foot{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding-bottom: 15px;
+}
+
+.footer-logo .sky{
+    font-size: 21px;
+    color: white;
+    margin-bottom: -5px;
+}
+
+.blue3{
+    color: #16baff;
+}
+
+.travel{
+    font-size: 9px;
+    color: #b9d9ff;
+}
+
+.footer-logo p{
+    font-size: 11px;
+    margin-top: 17px;
+    color: #d6e8ff;
+}
+
+.footer-links,
+.footer-services,
+.footer-social{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-links h4,
+.footer-services h4,
+.footer-social h4{
+    font-size: 12px;
+    margin-bottom: 3px;
+    color: white;
+}
+
+.footer-links a,
+.footer-services a{
+    text-decoration: none;
+    color: #d6e8ff;
+    font-size: 10px;
+}
+
+.footer-links a:hover,
+.footer-services a:hover{
+    color: #16baff;
+}
+
+.social-icons{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.social-icons a{
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    color: #16baff;
+    transform: translateY(-3px);
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    color: #d6e8ff;}
+
+
+@media (max-width: 1050px){
+
+    .package{
+        height: 600px;
+        font-size: 32px;
+    }
+
+    .container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .image{
+        height: 250px;
+        width: 100%;
+    }
+
+    .book_btn{
+        margin-left: 0;
+        align-self: center;
+    }
+
+    .offer{
+        height: 600px;
+        font-size: 32px;
+        background-position: center;
+    }
+
+    .all_destinations a{
+        font-size: 17px;
+        width: 85px;
+    }
+}
+
+@media (max-width: 768px){
+
+    header{
+        height: auto;
+        min-height: 60px;
+        padding: 10px 0;
+    }
+
+    .navbar{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 15px;
+        top: 0;
+        padding: 5px 10px;
+    }
+
+    .nav{
+        top: 0;
+        padding: 8px 5px;
+    }
+
+    .white,.blue{
+        font-size: 17px;
+    }
+
+    .trip{
+        width: 90px;
+        font-size: 13px;
+    }
+
+    .package{
+        height: 500px;
+        font-size: 28px;
+        text-align: center;
+        background-position: center;
+    }
+
+    .all_destinations{
+        height: auto;
+        min-height: 60px;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 5px;
+    }
+
+    .all_destinations a{
+        width: 80px;
+        font-size: 15px;
+    }
+
+    .container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .place{
+        font-size: 17px;
+    }
+
+    .image{
+        width: 100%;
+        height: 220px;
+    }
+
+    .book_btn{
+        margin-left: 0;
+        align-self: center;
+    }
+
+    .offer{
+        height: 500px;
+        font-size: 28px;
+        text-align: center;
+        padding: 0 10px;
+        box-sizing: border-box;
+        background-position: center;
+    }
+
+    .foot{
+        gap: 12px;
+    }
+
+    .footer{
+        padding: 18px 3% 10px;
+    }
+
+    .footer-bottom{
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px){
+
+    .navbar{
+        gap: 5px 8px;
+    }
+
+    .nav{
+        font-size: 12px;
+    }
+
+    #about_us,#destination,#services,#packages,#gallery,#contact,#home{
+        width: 65px;
+        font-size: 11px;
+    }
+
+    .white,.blue{
+        font-size: 15px;
+    }
+
+    .trip{
+        width: 80px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    .package{
+        height: 400px;
+        font-size: 23px;
+    }
+
+    .all_destinations{
+        gap: 8px;
+        padding: 10px 5px;
+    }
+
+    .all_destinations a{
+        width: 65px;
+        height: 25px;
+        font-size: 13px;
+    }
+
+    .container{
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 0 12px;
+    }
+
+    .place{
+        font-size: 18px;
+    }
+
+    .image{
+        width: 100%;
+        height: 250px;
+    }
+
+    .book_btn{
+        width: 90px;
+        height: 38px;
+        margin: 5px auto;
+    }
+
+    .offer{
+        height: 400px;
+        font-size: 22px;
+        padding: 0 12px;
+    }
+
+    .footer{
+        padding: 18px 4% 10px;
+    }
+
+    .foot{
+        grid-template-columns: 1.4fr 1fr 1fr 1fr;
+        gap: 8px;
+    }
+
+    .footer-logo .sky{
+        font-size: 18px;
+    }
+
+    .travel{
+        font-size: 8px;
+    }
+
+    .footer-logo p{
+        font-size: 9px;
+    }
+
+    .footer-links h4,
+    .footer-services h4,
+    .footer-social h4{
+        font-size: 10px;
+    }
+
+    .footer-links a,
+    .footer-services a{
+        font-size: 9px;
+    }
+
+    .social-icons{
+        gap: 7px;
+    }
+
+    .social-icons a{
+        font-size: 13px;
+    }
+
+    .footer-bottom{
+        font-size: 8px;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}
+
