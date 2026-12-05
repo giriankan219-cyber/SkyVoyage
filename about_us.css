@@ -88,13 +88,14 @@ header{
     font-weight: bold;
     border-bottom-left-radius:10px ;
     border-bottom-right-radius:10px ;
+    background-position: center;
 
 
 }
 .about_2{
     position: relative;
     top: 240px;
-    color: aqua;
+    color: blue;
     font-size: 20px;
 }
 .btn{

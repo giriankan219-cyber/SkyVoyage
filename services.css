@@ -84,6 +84,7 @@ header{
     color: white;
     font-size: 40px;
     font-weight:bold ;
+    background-position: center;
 }
 .grid_position{
     display: grid;
