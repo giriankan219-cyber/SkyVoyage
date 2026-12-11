@@ -1,0 +1,455 @@
+
+ *{
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 15px;
+}
+.nav{
+    text-decoration: none;
+    color:  white;
+    position: relative;
+    top: 5px;
+    cursor: pointer;
+    padding: 10px 0px 10px 0px;
+}
+body{
+   background-color: antiquewhite;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 60px;
+    
+}
+.white{
+    color: white;
+     font-weight: bold;
+    font-size: 20px;
+}
+.blue{
+    color: rgb(75, 12, 235);
+    font-weight: bold;
+    font-size: 20px;
+}
+.trip{
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    height: 30px;
+    border-radius: 15px;
+    width: 100px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    text-decoration: none;
+}
+#about_us,#destination,#services,#packages,#gallery,#contact,#home{
+    width: 75px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 13px;
+    transition: all 0.3s ease-in-out;
+}
+#destination:hover,#contact:hover,#packages:hover,#gallery:hover,#about_us:hover,#home:hover{
+
+    background-color: rgb(52, 235, 216);
+}
+#services{
+    background-color: rgb(52, 235, 216);
+    border-radius: 15px;
+    text-align: center;
+    
+}
+.trip:hover,.learn_btn:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+
+}
+.services, .grid_position, .grid, .travel_1, .footer {
+    opacity: 0;
+    transform: translateY(-60px);
+    transition: all 0.8s ease;
+}
+
+.grid.active:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+.services.active, .grid_position.active, .grid.active, .travel_1.active, .footer.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.services{
+    background-image: url("air-3.jpeg");
+    background-size: cover;
+    width: 100%;
+    height: 950px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+    font-weight:bold ;
+    background-position: center;
+}
+.grid_position{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    color: blue;
+    gap: 10px;
+    margin-top: 10px;
+}
+.grid{
+    background-color: rgba(99, 146, 212,0.5);
+    height: 200px;
+    width:400px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 30px;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 5px black;
+}
+.grid:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 10px black;
+}
+.travel_1{
+    background-image: url("beach-5.jpeg");
+    background-size: cover;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    flex-direction: column;
+    height: 700px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.travel_1 h2{
+    color: white;
+}
+.travel_1 p{
+    color: blue;
+}
+.learn_btn{
+    height: 40px;
+    width: 100px;
+    margin-top: 5px;
+    margin-right:60px ;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    transition: 0.3s;
+    background-color: blue;
+  
+}
+.learn_btn a{
+    color: white;
+    text-decoration: none;
+}
+.footer{
+    width: 100%;
+    background: #001d46;
+    color: white;
+    padding: 18px 4% 10px;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+.foot{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding-bottom: 15px;
+}
+
+.footer-logo .sky{
+    font-size: 21px;
+    color: white;
+    margin-bottom: -5px;
+}
+
+.blue3{
+    color: #16baff;
+}
+
+.travel{
+    font-size: 9px;
+    color: #b9d9ff;
+}
+
+.footer-logo p{
+    font-size: 11px;
+    margin-top: 17px;
+    color: #d6e8ff;
+}
+
+.footer-links,
+.footer-services,
+.footer-social{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-links h4,
+.footer-services h4,
+.footer-social h4{
+    font-size: 12px;
+    margin-bottom: 3px;
+    color: white;
+}
+
+.footer-links a,
+.footer-services a{
+    text-decoration: none;
+    color: #d6e8ff;
+    font-size: 10px;
+}
+
+.footer-links a:hover,
+.footer-services a:hover{
+    color: #16baff;
+}
+
+.social-icons{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.social-icons a{
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    color: #16baff;
+    transform: translateY(-3px);
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    color: #d6e8ff;}
+
+
+
+
+@media (max-width: 1200px) {
+    .grid_position {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+    }
+
+    .grid {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        min-height: 60px;
+        padding: 10px 0;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px 15px;
+        top: 0;
+        padding: 5px 10px;
+    }
+
+    .nav {
+        top: 0;
+        padding: 8px 5px;
+    }
+
+    #about_us,#destination,#services,#packages,
+    #gallery,#contact,#home {
+        width: auto;
+        min-width: 65px;
+    }
+
+    .trip {
+        width: 90px;
+    }
+
+    .services {
+        height: auto;
+        min-height: 850px;
+        padding: 40px 15px;
+        box-sizing: border-box;
+        font-size: 30px;
+    }
+
+    .grid_position {
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+        gap: 12px;
+    }
+
+    .grid {
+        width: 100%;
+        height: 170px;
+        font-size: 23px;
+    }
+
+    .travel_1 {
+        height: 550px;
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .learn_btn {
+        margin-right: 0;
+        margin-top: 15px;
+    }
+
+    .foot {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .footer {
+        padding: 20px 4% 12px;
+    }
+
+    .footer-bottom {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    #about_us,#destination,#services,#packages,#gallery,#contact,#home{
+        width: 51px;
+        font-size: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        gap: 5px 8px;
+    }
+
+    .nav {
+        font-size: 12px;
+    }
+
+     #about_us,#destination,#services,#packages,#gallery,#contact,#home{
+        width: 51px;
+        font-size: 8px;
+    }
+    .white,.blue {
+        font-size: 17px;
+    }
+
+    .trip {
+        width: 80px;
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .services {
+        min-height: 750px;
+        font-size: 23px;
+        padding: 30px 10px;
+    }
+
+    .grid_position {
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .grid {
+        width: 100%;
+        max-width: 350px;
+        height: 140px;
+        font-size: 22px;
+    }
+
+    .travel_1 {
+        height: 450px;
+        font-size: 23px;
+        padding: 15px;
+    }
+
+    .learn_btn {
+        width: 110px;
+        height: 38px;
+    }
+
+    .foot {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 15px;
+    }
+
+    .footer-logo .sky {
+        font-size: 19px;
+    }
+
+    .footer-logo p {
+        font-size: 10px;
+    }
+
+    .footer-links h4,
+    .footer-services h4,
+    .footer-social h4 {
+        font-size: 11px;
+    }
+
+    .footer-links a,
+    .footer-services a {
+        font-size: 10px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        font-size: 9px;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .foot {
+        grid-template-columns: 1fr;
+    }
+
+    .grid {
+        max-width: 280px;
+    }
+
+    .navbar {
+        gap: 5px;
+    }
+
+    .nav {
+        font-size: 11px;
+    }
+}
