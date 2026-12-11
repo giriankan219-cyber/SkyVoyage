@@ -1,0 +1,972 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 15px;
+}
+.nav{
+    text-decoration: none;
+    color:  white;
+    position: relative;
+    top: 5px;
+    cursor: pointer;
+    padding: 10px 0px 10px 0px;
+}
+body{
+   background-color: antiquewhite;
+}
+header{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 60px;
+    
+}
+.white{
+    color: white;
+     font-weight: bold;
+    font-size: 20px;
+}
+.blue{
+    color: rgb(75, 12, 235);
+    font-weight: bold;
+    font-size: 20px;
+}
+.trip{
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    height: 30px;
+    border-radius: 15px;
+    width: 100px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    text-decoration: none;
+}
+#about_us,#destination,#services,#packages,#gallery,#contact,#home{
+    width: 75px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 13px;
+    transition: all 0.3s ease-in-out;
+}
+#about_us:hover,#services:hover,#packages:hover,#gallery:hover,#contact:hover,#home:hover{
+
+    background-color: rgb(52, 235, 216);
+}
+#destination{
+    background-color: rgb(52, 235, 216);
+    border-radius: 15px;
+    text-align: center;
+    
+}
+.trip:hover,.btn:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+
+}
+.des{
+    background-image: url("couple-3.jpeg");
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black
+
+}
+.all_destinations{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    top: 15px;
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 60px;
+    margin-top: 3px;
+    border-radius: 20px;
+    
+    
+
+}
+.all_destinations a{
+    color: aliceblue;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+     width: 100px;
+      height: 30px;
+      transition: all 0.3s ease-in-out;
+       border-radius: 20px;
+}
+     
+.asia:hover,.europe:hover,.america:hover,.others:hover{
+
+      background-color: rgb(52, 235, 216);
+   
+}
+.all{
+     background-color: rgb(52, 235, 216);
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    margin-top:20px ;
+   
+    
+
+}
+.place.active:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+.place{
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    transition: all 0.3s ease-in-out;
+    color: whitesmoke;
+    font-size: 20px;
+    font-weight: bold;
+    height: 200px;
+    background-position: center;
+    background-size: cover;
+    cursor: pointer;
+    box-shadow: 0 0 4px black;
+
+}
+.des, .all_destinations, .container, .place, .discover, .footer {
+    opacity: 0;
+    transform: translateY(-60px);
+    transition: all 0.8s ease;
+}
+
+.des.active, .all_destinations.active, .container.active, .place.active, .discover.active, .footer.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+#bali{
+  
+    background-image: url("beauty.jpeg");
+
+}
+#paris{
+    background-image: url("tower.jpeg");
+    
+}
+#dubai{
+   
+    background-image: url("tower4.jpeg");
+
+   
+}
+#switzerland{
+   
+    background-image: url("swizerland.jpeg");
+
+      
+}
+#thailand{
+   
+    background-image: url("beach-2.jpeg");
+ 
+
+}
+#maldives{
+   
+    background-image: url("beach-3.jpeg");
+    
+
+}
+.place a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+#tajmahal{
+  
+    background-image: url("Tajmahal.jpeg");
+
+}
+#great-wall-of-china{
+    background-image: url("Great-wall-of-china.jpeg");
+    
+}
+#mount-fuji{
+   
+    background-image: url("mount-fuji.jpeg");
+
+   
+}
+#petronas-towers{
+   
+    background-image: url("petronas-towers.jpeg");
+
+      
+}
+#marina-bay-sands{
+   
+    background-image: url("marina-bey-stands.jpeg");
+ 
+
+}
+#ha-long-bay{
+   
+    background-image: url("ha-long-bay.jpeg");
+    
+
+}
+#angkor-wat{
+  
+    background-image: url("angkor-wat.jpeg");
+
+}
+#Petra{
+    background-image: url("petra.jpeg");
+    
+}
+#banaue-rice-terraces{
+   
+    background-image: url("benauge-rice-terraces.jpeg");
+
+   
+}
+#sigriya{
+   
+    background-image: url("sigiriya.jpeg");
+
+      
+}
+#faisal-mosque{
+   
+    background-image: url("faisal-mosque.jpeg");
+    color: black;
+ 
+
+}
+#registan-square{
+   
+    background-image: url("registan-square.jpeg");
+    
+
+}
+#museum-of-islamic-art{
+  
+    background-image: url("museum-of-islamic-art.jpeg");
+
+}
+#gyeongbokgung-palace{
+    background-image: url("gyeongbokgung-palace.jpeg");
+    
+}
+#gardens-by-the-bay{
+   
+    background-image: url("gardens-by-the-bay.jpeg");
+
+   
+}
+#goa{
+   
+    background-image: url("goa.jpeg");
+
+      
+}
+#Statue-of-Liberty{
+   
+    background-image: url("statue-of-liberty.jpeg");
+ 
+
+}
+#Grand-Canyon{
+   
+    background-image: url("grand-caniyon.jpeg");
+    
+
+}
+#Times-Square{
+  
+    background-image: url("times-square.jpeg");
+
+}
+#Golden-Gate-Bridge{
+    background-image: url("golden-gate-bridge.jpeg");
+    
+}
+#Niagara-Falls{
+   
+    background-image: url("niagara-falls.jpeg");
+
+   
+}
+#Lake-Louise{
+   
+    background-image: url("lake-louise.jpeg");
+
+      
+}
+#Chichen-Itza{
+   
+    background-image: url("chicken-itza.jpeg");
+ 
+
+}
+#Cancun{
+   
+    background-image: url("cancun.jpeg");
+    
+
+}
+#Havana{
+  
+    background-image: url("havana.jpeg");
+
+}
+#Christ-the-Redeemer{
+    background-image: url("christ-the-redeemer.jpeg");
+    
+}
+#Iguazu-Falls{
+   
+    background-image: url("iguazu-falls.jpeg");
+    color: black;
+
+
+   
+}
+#Machu-Picchu{
+   
+    background-image: url("machu-picchu.jpeg");
+
+      
+}
+#Salar-de-Uyuni{
+   
+    background-image: url("salar-de-uyuni.jpeg");
+    color: black;
+ 
+
+}
+#Salar-de-Uyuni a{
+   
+    
+    color: black;
+ 
+
+}
+#Cartagena{
+   
+    background-image: url("cartagena.jpeg");
+    
+
+}
+#Torres-del-Paine{
+  
+    background-image: url("torres-del-paine.jpeg");
+
+}
+#Eiffel-Tower{
+    background-image: url("eiffel-tower.jpeg");
+    
+}
+#Colosseum{
+   
+    background-image: url("colossesum.jpeg");
+
+   
+}
+#Big-Ben{
+   
+    background-image: url("big-ben.jpeg");
+
+      
+}
+#Santorini{
+   
+    background-image: url("santorini.jpeg");
+    color: black;
+ 
+
+}
+#Santorini a{
+    color: black;
+}
+#Swiss-Alps{
+   
+    background-image: url("swiss-alps.jpeg");
+    
+
+}
+#Sagrada-Familia{
+  
+    background-image: url("sagrada-familia.jpeg");
+
+}
+#Amsterdam-Canals{
+    background-image: url("amsterdam-canals.jpeg");
+    
+}
+#Brandenburg-Gate{
+   
+    background-image: url("brandenburg-gate.jpeg");
+
+   
+}
+#Charles-Bridge{
+   
+    background-image: url("charles-bridge.jpeg");
+
+      
+}
+#Parliament-Building{
+   
+    background-image: url("parliament-building.jpeg");
+ 
+
+}
+#Venice{
+   
+    background-image: url("venice.jpeg");
+    
+
+}
+#Northern-Lights{
+  
+    background-image: url("northen-lights.jpeg");
+
+}
+#Dubrovnik{
+    background-image: url("durbrovnik.jpeg");
+    
+}
+#Neuschwanstein-Castle{
+   
+    background-image: url("neuschwanstein-castle.jpeg");
+
+   
+}
+#Saint-Basils-Cathedral{
+   
+    background-image: url("saint-basils-cathedral.jpeg");
+
+      
+}
+#Norwegian-Fjords{
+   
+    background-image: url("norwegian-fjords.jpeg");
+ 
+
+}
+#Bruges{
+   
+    background-image: url("bruges.jpeg");
+    
+
+}
+#Lisbon{
+   
+    background-image: url("lisbon.jpeg");
+    
+
+}
+#Lake-Bled{
+   
+    background-image: url("lake-bled.jpeg");
+    
+
+}
+#Edinburgh-Castle{
+   
+    background-image: url("edinburgh-castle.jpeg");
+    
+
+}
+#Pyramids-of-Giza{
+   
+    background-image: url("pyramids-of-giza.jpeg");
+    
+
+}
+#Table-Mountain{
+   
+    background-image: url("table-mountain.jpeg");
+    
+
+}
+#Victoria-Falls{
+   
+    background-image: url("victoria-falls.jpeg");
+    color: black;
+    
+
+}
+#Victoria-Falls a{
+    color: black;
+}
+#Serengeti-National-Park{
+   
+    background-image: url("serengeti-national-park.jpeg");
+    
+
+}
+#Mount-Kilimanjaro{
+   
+    background-image: url("mount-kilimanjaro.jpeg");
+    
+
+}
+#Marrakech{
+   
+    background-image: url("marrakech.jpeg");
+    color: black;
+    
+
+}
+#Marrakech a{
+    color: black;
+} 
+
+#Anse-Source-dArgent{
+   
+    background-image: url("anse-source-dargent.jpeg");
+    color: black;
+    
+
+}
+#Anse-Source-dArgent a{
+    color: black;
+} 
+#Maasai-Mara{
+   
+    background-image: url("maasai-mara.jpeg");
+      color: black;
+    
+
+}
+#Maasai-Mara a{
+    color: black;
+} 
+#Sydney-Opera-House{
+   
+    background-image: url("sydney-opera-house.jpeg");
+    
+
+}
+#Great-Barrier-Reef{
+   
+    background-image: url("great-barrier-reef.jpeg");
+    color: black;
+    
+
+}
+#Milford-Sound{
+   
+    background-image: url("malford-sound.jpeg");
+    
+
+}
+#Hobbiton{
+   
+    background-image: url("hobbiton.jpeg");
+    
+
+}
+#Bora-Bora{
+   
+    background-image: url("bora-bora.jpeg");
+    color: black;
+    
+
+}
+#Easter-Island{
+   
+    background-image: url("easter-island.jpeg");
+    
+
+}
+#Fiji-Islands{
+   
+    background-image: url("fiji-islands.jpeg");
+    color: black;
+    
+
+}
+#Bruges{
+   
+    background-image: url("bruges.jpeg");
+    
+
+}
+
+.discover{
+    background-image: url("single-4.jpeg");
+    color: white;
+    width: 100%;
+    background-size: cover;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: black;
+    font-size: 40px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.button{
+    width: 150px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 20px;
+    border: none;
+    color: whitesmoke;
+    background-color: blue;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+.button:hover{
+    transform: scale(1.05);
+}
+
+.footer{
+    width: 100%;
+    background: #001d46;
+    color: white;
+    padding: 18px 4% 10px;
+    box-sizing: border-box;
+}
+
+.foot{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding-bottom: 15px;
+}
+
+.footer-logo .sky{
+    font-size: 21px;
+    color: white;
+    margin-bottom: -5px;
+}
+
+.blue3{
+    color: #16baff;
+}
+
+.travel{
+    font-size: 9px;
+    color: #b9d9ff;
+}
+
+.footer-logo p{
+    font-size: 11px;
+    margin-top: 17px;
+    color: #d6e8ff;
+}
+
+.footer-links,
+.footer-services,
+.footer-social{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-links h4,
+.footer-services h4,
+.footer-social h4{
+    font-size: 12px;
+    margin-bottom: 3px;
+    color: white;
+}
+
+.footer-links a,
+.footer-services a{
+    text-decoration: none;
+    color: #d6e8ff;
+    font-size: 10px;
+}
+
+.footer-links a:hover,
+.footer-services a:hover{
+    color: #16baff;
+}
+
+.social-icons{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.social-icons a{
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    color: #16baff;
+    transform: translateY(-3px);
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    color: #d6e8ff;}
+
+
+
+
+
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .all_destinations a {
+        font-size: 17px;
+    }
+
+    .des {
+        height: 600px;
+        text-align: center;
+    }
+
+    .discover {
+        height: 650px;
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .policy {
+        left: 0;
+    }
+
+    .info3,
+    .info4 {
+        margin-left: 0;
+        gap: 30px;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .navbar {
+        top: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0 10px;
+    }
+
+    .nav {
+        font-size: 12px;
+        padding: 8px 4px;
+    }
+
+    #about_us,
+    #destination,
+    #services,
+    #packages,
+    #gallery,
+    #contact,
+    #home {
+        width: auto;
+        min-width: 65px;
+    }
+
+    .trip {
+        width: 85px;
+        font-size: 12px;
+    }
+
+    .des {
+        height: 500px;
+        font-size: 18px;
+        text-align: center;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .all_destinations {
+        height: auto;
+        min-height: 60px;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px 5px;
+    }
+
+    .all_destinations a {
+        width: auto;
+        min-width: 75px;
+        font-size: 15px;
+    }
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .place {
+        height: 180px;
+        font-size: 17px;
+    }
+
+    .place a {
+        font-size: 17px;
+    }
+
+    .discover {
+        height: 500px;
+        font-size: 28px;
+        text-align: center;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .button {
+        width: 130px;
+        height: 45px;
+        font-size: 17px;
+    }
+
+    .footer {
+        padding: 18px 4% 10px;
+    }
+
+    .foot {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .footer-bottom {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+     #about_us,#destination,#services,#packages,#gallery,#contact,#home{
+        width: 51px;
+        font-size: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        gap: 5px;
+    }
+
+    .nav {
+        font-size: 11px;
+        padding: 7px 3px;
+    }
+
+    #about_us,#services,#packages,#gallery,#contact,#home{
+        width: 51px;
+        font-size: 8px;
+    }
+
+    .trip {
+        width: 75px;
+        height: 28px;
+        font-size: 11px;
+    }
+
+    .des {
+        height: 400px;
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .all_destinations {
+        gap: 6px;
+        padding: 10px 5px;
+        border-radius: 12px;
+    }
+
+    .all_destinations a {
+        min-width: 60px;
+        height: 25px;
+        font-size: 13px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 15px 12px;
+    }
+
+    .place {
+        height: 220px;
+        font-size: 18px;
+    }
+
+    .place a {
+        font-size: 18px;
+    }
+
+    .discover {
+        height: 350px;
+        font-size: 22px;
+        padding: 10px;
+    }
+
+    .button {
+        width: 120px;
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .foot {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .footer-logo .sky {
+        font-size: 18px;
+    }
+
+    .footer-logo p {
+        font-size: 10px;
+    }
+
+    .footer-links h4,
+    .footer-services h4,
+    .footer-social h4 {
+        font-size: 11px;
+    }
+
+    .footer-links a,
+    .footer-services a {
+        font-size: 9px;
+    }
+
+    .social-icons {
+        gap: 8px;
+    }
+
+    .footer-bottom {
+        font-size: 8px;
+    }
+}
+
